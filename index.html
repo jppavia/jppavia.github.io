@@ -110,7 +110,8 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
   section{padding:20px 0;break-inside:avoid-page}
 }
 
-.sup{list-style:none;padding-left:0;gap:14px}
+.sup{list-style:disc;padding-left:1.2em;gap:14px}
+.sup li::marker{color:var(--muted)}
 .sup span{display:block;color:var(--muted);font-size:.95rem}
 /* Contacts */
 .mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin:0 0 8px}
@@ -287,56 +288,42 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 
       <h3 class="grp">Supervision</h3>
       <p class="inst">PhD theses in progress</p>
-      <ul style="list-style: none; padding-left: 0;">
+      <ul class="simple sup">
         <li><strong>Design and Development of RIS-aided XL-MIMO Transmission and Reception Schemes</strong><span>Diogo Roque Mendes</span></li>
         <li><strong>Federated Hybrid Intrusion Detection for IoT under Non-IID and Adversarial Conditions</strong><span>Mohamad Alzoubi</span></li>
       </ul>
       <p class="inst">MSc dissertations in progress</p>
-      <ul style="list-style: none; padding-left: 0;">
-        <!-- MSc supervisions: ongoing -->
-<ul>
-  <li><strong>AI-assisted visual guidance for breast cancer surgery</strong><span>Bruno Miguel Teixeira Santos</span></li>
-  <li><strong>Automated penetration testing framework for IoT networks</strong><span>João Diogo Landeiro Ferreira Baptista Mateus</span></li>
-  <li><strong>Detecting AI agent-driven attacks through network traffic analysis</strong><span>Vasco Lourenço da Silva Pereira</span></li>
-  <li><strong>Threat prevention in enterprise environments</strong><span>Eric Ricardo Fernandes do Rosário</span></li>
-  <li><strong>A geographic comparison of national cybersecurity strategies</strong><span>João Miguel Pinto Ferreira Nunes</span></li>
-  <li><strong>A secure remote access framework for client environments</strong><span>Daniel Coelho Morais</span></li>
-  <li><strong>Structured threat hunting against AI-enhanced threats using MITRE ATT&amp;CK</strong><span>João Filipe de Melo Ribeiro Henriques Mesquita</span></li>
-  <li><strong>Cybersecurity KPIs and management dashboards under NIS2</strong><span>José Eduardo Beiçudo Galinha</span></li>
-  <li><strong>Detecting API abuse through user behaviour analysis</strong><span>David Volovei</span></li>
-  <li><strong>Compliance analysis of authentication security policies</strong><span>João Pedro dos Santos Esteves Cajado</span></li>
-  <li><strong>Anomaly detection in bank customers' digital journeys from event logs</strong><span>Pedro Miguel Nunes Miranda</span></li>
-  <li><strong>Aligning organisations with cybersecurity best practices</strong><span>Luykes Fernandes de Ceita Varela</span></li>
-  <li><strong>The impact of Capture the Flag exercises on cybersecurity education</strong><span>António Pedro Fernandes de Bastos Sécio Gomes</span></li>
-  <li><strong>Adversarial attacks on machine learning-based intrusion detection systems</strong><span>David Sousa Domingues</span></li>
-  <li><strong>LLM-assisted incident detection and response in a Security Operations Center</strong><span>Tiago Afonso Baliza Teodoro</span></li>
-  <li><strong>Cybersecurity awareness among telemedicine health professionals</strong><span>Omobolanle Joy Mefful</span></li>
-  <li><strong>An intelligent security incident triage platform for the University of Lisbon CSIRT</strong><span>Letícia Gonçalves Cascais</span></li>
-  <li><strong>A cybersecurity management methodology for the Port of Luanda based on NIST CSF 2.0 and CIS Controls v8.1</strong><span>Wandir Etiene Louro Moreira de Castro</span></li>
-  <li><strong>A comparative analysis of dynamic routing protocols: OSPF, EIGRP and BGP</strong><span>Didier Jovany Soares António</span></li>
-  <li><strong>Optimizing data transmission between healthcare provider handovers</strong><span>João Miguel Fernandes Teixeira</span></li>
-  <li><strong>Planning private 5G networks</strong><span>Miguel António Panzo Joel</span></li>
-  <li><strong>Counter-UAS threat prioritisation at large civil events</strong><span>Luís Manuel Maceiro Cantante</span></li>
-  <li><strong>Detection and mitigation of DDoS attacks in peer-to-peer networks</strong><span>Ivo Miguel de Sousa Rebelo</span></li>
-  <li><strong>Security of widely used open-source web applications</strong><span>Pedro José Guerra Monteiro dos Santos</span></li>
-</ul>
-
-<!-- MSc supervisions: completed -->
-<ul>
-  <li><strong>Data privacy and information security in education with generative AI</strong><span>Ana Mónica Martins dos Santos</span></li>
-  <li><strong>A secure network for digital health: EHR-Crawler</strong><span>Stefano Dalmiani</span></li>
-  <li><strong>Health professionals' digital skills for the European Health Data Space</strong><span>Alessandro Catanese</span></li>
-  <li><strong>APTIoT: a standardised penetration testing framework for IoT</strong><span>Marco Antônio Moreira Pinho de Camargo</span></li>
-  <li><strong>Anticipating financial risk with machine learning for telecom debt management</strong><span>Filipe de Oliveira Faustino Arsénio</span></li>
-  <li><strong>AI-based cybersecurity risk assessment in the financial sector</strong><span>João Miguel Isidro Antas</span></li>
-  <li><strong>An online follow-up system for healthcare</strong><span>Tiago Alexandre Pinto da Águeda</span></li>
-  <li><strong>An intelligent platform for automated web vulnerability detection</strong><span>Diogo da Silva Moreira</span></li>
-</ul>
+      <ul class="simple sup">
+        <li><strong>Optimizing data transmission between healthcare provider handovers</strong><span>João Miguel Fernandes Teixeira</span></li>
+        <li><strong>Assessing the Security of Widely Used Open-Source Web Applications on the WWW</strong><span>Pedro José Guerra Monteiro dos Santos</span></li>
+        <li><strong>Private 5G Network Planning</strong><span>Miguel António Panzo Joel</span></li>
+        <li><strong>Intelligent Attack Detection System</strong><span>João Mário Cortiços Lameiras</span></li>
+        <li><strong>Optimizing C-UAS Systems through Computer Vision and Artificial Intelligence</strong><span>Luís Manuel Maceiro Cantante</span></li>
+        <li><strong>Compliance Analysis of Authentication Information Security Policies</strong><span>João Pedro dos Santos Esteves Cajado</span></li>
+        <li><strong>Detection and Mitigation of DDoS Attacks in Peer-to-Peer Networks</strong><span>Ivo Miguel de Sousa Rebelo</span></li>
+        <li><strong>The Impact of the Advent of AI on Cybersecurity Professionals</strong><span>João Miguel Pinto Ferreira Nunes</span></li>
+        <li><strong>IT Security Plan in a School Context: Managing Digital Risks in the Modern Era</strong><span>Mara Patrícia Falé Esteves Inácio</span></li>
+        <li><strong>AI-Assisted Visual Guidance for Breast Cancer Surgery</strong><span>Bruno Miguel Teixeira Santos</span></li>
+        <li><strong>Automated Penetration Testing Framework for IoT Networks</strong><span>João Diogo Landeiro Ferreira Baptista Mateus</span></li>
+        <li><strong>Detecting AI Agent-Driven Attacks through Network Traffic Analysis</strong><span>Vasco Lourenço da Silva Pereira</span></li>
+        <li><strong>Threat Prevention in Enterprise Environments</strong><span>Eric Ricardo Fernandes do Rosário</span></li>
+        <li><strong>A Secure Remote Access Framework for Client Environments</strong><span>Daniel Coelho Morais</span></li>
+        <li><strong>Structured Threat Hunting against AI-Enhanced Threats using MITRE ATT&amp;CK</strong><span>João Filipe de Melo Ribeiro Henriques Mesquita</span></li>
+        <li><strong>Cybersecurity KPIs and Management Dashboards under NIS2</strong><span>José Eduardo Beiçudo Galinha</span></li>
+        <li><strong>Detecting API Abuse through User Behaviour Analysis</strong><span>David Volovei</span></li>
+        <li><strong>Anomaly Detection in Bank Customers' Digital Journeys from Event Logs</strong><span>Pedro Miguel Nunes Miranda</span></li>
+        <li><strong>Aligning Organisations with Cybersecurity Best Practices</strong><span>Luykes Fernandes de Ceita Varela</span></li>
+        <li><strong>The Impact of Capture the Flag Exercises on Cybersecurity Education</strong><span>António Pedro Fernandes de Bastos Sécio Gomes</span></li>
+        <li><strong>Adversarial Attacks on Machine Learning-Based Intrusion Detection Systems</strong><span>David Sousa Domingues</span></li>
+        <li><strong>LLM-Assisted Incident Detection and Response in a Security Operations Center</strong><span>Tiago Afonso Baliza Teodoro</span></li>
+        <li><strong>Cybersecurity Awareness among Telemedicine Health Professionals</strong><span>Omobolanle Joy Mefful</span></li>
+        <li><strong>An Intelligent Security Incident Triage Platform for the University of Lisbon CSIRT</strong><span>Letícia Gonçalves Cascais</span></li>
+        <li><strong>A Cybersecurity Management Methodology for the Port of Luanda based on NIST CSF 2.0 and CIS Controls v8.1</strong><span>Wandir Etiene Louro Moreira de Castro</span></li>
+        <li><strong>A Comparative Analysis of Dynamic Routing Protocols: OSPF, EIGRP and BGP</strong><span>Didier Jovany Soares António</span></li>
       </ul>
       <p class="inst">MSc dissertations completed</p>
-      <ul style="list-style: none; padding-left: 0;">
+      <ul class="simple sup">
         <li><strong>Data Privacy and Information Security in Educational Environments Using Generative Artificial Intelligence (2026)</strong><span>Ana Mónica Martins dos Santos</span></li>
-        <li><strong>Assessing the Security of Widely Used Open-Source Web Applications on the WWW (2026)</strong><span>Pedro José Guerra Monteiro dos Santos</span></li>
         <li><strong>APTIoT: A Framework for Standardized Penetration Testing of IoT (2026)</strong><span>Marco Antônio Moreira Pinho de Camargo</span></li>
         <li><strong>EHR-Crawler: A Secure Network for Digital Health (2026)</strong><span>Stefano Dalmiani</span></li>
         <li><strong>Digital Skills of Healthcare Professionals for Implementing the European Health Data Space (2026)</strong><span>Alessandro Catanese</span></li>
