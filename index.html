@@ -121,6 +121,9 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;max-width:none}
 .entries.cards li{display:block;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:14px 18px;font-size:.95rem}
 .cards strong{display:block;font:600 1.1rem var(--serif);margin-bottom:4px}
+/* Justified paragraphs (left-aligned on narrow screens, where justification leaves gaps) */
+.text p:not(.inst):not(.pubnote):not(.cta),.entries.exp p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+@media (max-width:720px){.text p,.entries.exp p{text-align:left;hyphens:manual;-webkit-hyphens:manual}}
 /* Contacts */
 .mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin:0 0 8px}
 .mail a.addr{font:600 clamp(1.25rem,3.6vw,1.75rem)/1.2 var(--serif);text-decoration:none;border-bottom:2px solid var(--accent);overflow-wrap:anywhere}
